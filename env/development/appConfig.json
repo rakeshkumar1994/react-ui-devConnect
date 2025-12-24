@@ -1,0 +1,6 @@
+{
+    "appName": "DevConnect",
+    "version": "1.0.0",
+    "apiBaseUrl": "http://localhost:8080",
+    "apiEndpoint": "/api/v1"
+}
